@@ -70,4 +70,4 @@
 </td></tr>
 </table>
 
-<img src="assets/night-desk.webp" width="100%" alt="A ginger cat sleeps beside a glowing terminal overlooking Bangkok at night.">
+<img src="assets/night-desk.webp" width="100%" alt="A white cat sleeps beside a glowing terminal as rain falls over Tokyo Tower.">
