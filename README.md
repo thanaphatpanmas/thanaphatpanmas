@@ -15,7 +15,7 @@
 </td><td width="30%" align="center" valign="middle">
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-cat.webp">
-  <img src="assets/terminal-cat-sway.webp" width="264" alt="A ginger cat waves from behind a purple terminal">
+  <img src="assets/terminal-cat-loop.webp" width="264" alt="A ginger cat waves and taps the keyboard of a purple terminal">
 </picture>
 </td></tr>
 <tr><td colspan="2">
@@ -26,7 +26,6 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" width="40" height="40" alt="Python" title="Python">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CS.svg" width="40" height="40" alt="C#" title="C#">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Dart-Dark.svg" width="40" height="40" alt="Dart" title="Dart">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CPP.svg" width="40" height="40" alt="C++" title="C++">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/HTML.svg" width="40" height="40" alt="HTML" title="HTML">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg" width="40" height="40" alt="CSS" title="CSS">
   <img src="assets/skills/sql.svg" width="40" height="40" alt="SQL" title="SQL">
@@ -70,4 +69,7 @@
 </td></tr>
 </table>
 
-<img src="assets/night-desk.webp" width="100%" alt="A white cat sleeps beside a glowing terminal as rain falls over Tokyo Tower.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-desk.webp">
+  <img src="assets/night-desk-loop.webp" width="100%" alt="A white cat yawns and stretches beside a glowing terminal as a train passes through rainy Tokyo.">
+</picture>
