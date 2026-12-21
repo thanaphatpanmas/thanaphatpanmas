@@ -45,6 +45,7 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/FastAPI.svg" width="40" height="40" alt="FastAPI" title="FastAPI">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/NodeJS-Dark.svg" width="40" height="40" alt="Node.js" title="Node.js">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="40" height="40" alt="Express" title="Express">
+  <img src="assets/skills/strapi.svg" width="40" height="40" alt="Strapi" title="Strapi">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MongoDB.svg" width="40" height="40" alt="MongoDB" title="MongoDB">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Redis-Dark.svg" width="40" height="40" alt="Redis" title="Redis">
