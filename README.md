@@ -49,6 +49,7 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MongoDB.svg" width="40" height="40" alt="MongoDB" title="MongoDB">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Redis-Dark.svg" width="40" height="40" alt="Redis" title="Redis">
   <img src="assets/skills/rustfs.svg" width="40" height="40" alt="RustFS (S3 storage)" title="RustFS (S3 storage)">
+  <img src="assets/skills/minio.svg" width="40" height="40" alt="MinIO (S3 storage)" title="MinIO (S3 storage)">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Firebase-Dark.svg" width="40" height="40" alt="Firebase" title="Firebase">
   <img src="assets/dock-divider.webp" alt="" width="10" height="40">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Flutter-Dark.svg" width="40" height="40" alt="Flutter" title="Flutter">
