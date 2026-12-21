@@ -46,14 +46,12 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/ExpressJS-Dark.svg" width="40" height="40" alt="Express" title="Express">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/PostgreSQL-Dark.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MongoDB.svg" width="40" height="40" alt="MongoDB" title="MongoDB">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/MySQL-Dark.svg" width="40" height="40" alt="MySQL" title="MySQL">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Redis-Dark.svg" width="40" height="40" alt="Redis" title="Redis">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Firebase-Dark.svg" width="40" height="40" alt="Firebase" title="Firebase">
   <img src="assets/dock-divider.webp" alt="" width="10" height="40">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Flutter-Dark.svg" width="40" height="40" alt="Flutter" title="Flutter">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg" width="40" height="40" alt="React Native" title="React Native">
   <img src="assets/skills/expo.svg" width="40" height="40" alt="Expo" title="Expo">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/DotNet.svg" width="40" height="40" alt=".NET" title=".NET">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Unity-Dark.svg" width="40" height="40" alt="Unity" title="Unity">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Godot-Dark.svg" width="40" height="40" alt="Godot" title="Godot">
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Arduino.svg" width="40" height="40" alt="Arduino" title="Arduino">
